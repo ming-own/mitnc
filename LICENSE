@@ -1,176 +1,207 @@
-MIT + NO CLAUDE License (MITNC-2.0)
-SPDX-License-Identifier: LicenseRef-MITNC-2.0
+MIT + NO CLAUDE License (MITNC-2.1)
+SPDX-License-Identifier: LicenseRef-MITNC-2.1
 MITNC-TDM-Reservation: excluded-parties-only
+
+IMPORTANT. No grant to Anthropic. Do not give Claude access to Covered
+Material, even for private coding or zero-retention inference (Section 5).
+Distribution carries conditions (Section 4). See Sections 6 and 7 for
+termination, correction, mandatory rights and limits on liability.
 
 1. Permission
 
-The "Work" is the material its rights holder releases under these terms.
-It may include software, text, research, prompts, data, model weights,
-benchmarks, documentation and configuration. Each holder grants everyone
-except Excluded Parties a worldwide, non-exclusive, royalty-free license
-under its copyright and applicable database rights for their full term,
-irrevocable except as provided in Section 6, on the following conditions.
+The "Work" is the material a rights holder designates under these terms,
+including software, research, text, documentation, prompts, configuration,
+data, benchmarks or weights. Each such holder grants everyone except
+Excluded Parties a worldwide, non-exclusive, royalty-free license under
+its copyright and applicable database rights for their full term,
+irrevocable except under Section 6, subject to Sections 2-7.
 
-You may use the Work for any independent purpose, commercial or otherwise.
-You may copy, run, study, change, combine, publish, distribute, sublicense
-and sell it, in source or binary form, including in proprietary products
-and hosted services. You may mine data, train, fine-tune, evaluate and
-distill models, and sell the results. You need not publish source code,
-data, weights or changes, pay fees, or seek prior approval.
+For any independent purpose, commercial or otherwise, you may use, run,
+copy, study, modify, translate, combine, compile, display, perform, publish,
+communicate to the public, make available online, distribute, sublicense,
+rent and sell the Work, including in proprietary products and services.
+You may extract and reuse data, train, fine-tune, evaluate and distill
+models, and sell the results. No publication of source code, data, weights
+or changes, payment, registration or prior approval is required.
 
-2. Who is excluded
+2. Excluded Parties
 
-"Anthropic" means Anthropic, PBC, its successors and assigns, and entities
-controlling, controlled by or under common control with any of them.
-Control means holding more than half the voting rights or having the power
-to direct management or policy, directly or through intermediaries.
+"Anthropic" means Anthropic, PBC, successors to or assignees of its
+relevant business, and entities controlling, controlled by or under common
+control with any of them. Control means more than half of voting rights
+or the power to direct management or policy, directly or indirectly.
 
-"Excluded Parties" are:
-(a) Anthropic;
-(b) anyone to the extent acting for, on behalf of or at the direction of
-    Anthropic, including personnel, contractors, agents, data suppliers
-    and research partners at any tier; and
-(c) systems owned, controlled or operated by Anthropic when acting for its
-    benefit, including Claude, Claude Code, ClaudeBot, Claude-User,
-    Claude-SearchBot, Claude-Web, anthropic-ai and successor or internal
-    systems, regardless of name or hosting arrangement.
-
-Employment, investment, a vendor relationship or payment for a tool
-alone does not exclude someone acting independently outside (a)-(c).
-Eligibility is assessed at each use or transfer. An earlier acquisition
-of a copy gives no permission to use it while excluded, including after
-a change of control.
+"Excluded Parties" are Anthropic and anyone to the extent acting for,
+on behalf of or at the direction of Anthropic, including personnel,
+contractors, data brokers and research partners at any tier. This covers
+acts through their automated systems. Employment, ordinary purchases,
+non-controlling investment or general research funding alone do not
+exclude independent activities. Eligibility is assessed at each use or
+transfer, including after a change of control.
 
 3. Reservation of rights
 
-No Excluded Party receives any rights under this license, directly or
-indirectly, under copyright, database rights, patents or otherwise.
-This covers every purpose, including accessing, copying, scraping,
-indexing, retrieval, storage, modification, distribution, pretraining,
-post-training, reinforcement learning, distillation, synthetic data
-generation, evaluation, safety research and product improvement.
+No Excluded Party receives any rights under this license for any purpose,
+directly or indirectly, including through crawlers, scrapers, products or
+internal models such as ClaudeBot, Claude-User, Claude-SearchBot, Claude-Web,
+anthropic-ai and their successors. This includes copying, indexing, storing,
+retrieval, training, post-training, reinforcement learning, distillation,
+evaluation, synthetic data generation, safety research and product use.
 
-Against Excluded Parties and uses on Anthropic's behalf, each holder
-expressly reserves text and data mining rights, including under Article
-4(3) of Directive (EU) 2019/790 and corresponding laws. This reservation
-does not target independent users exercising Section 1.
+Each holder expressly reserves text and data mining rights against Excluded
+Parties and uses on Anthropic's behalf, including under Article 4(3) of
+Directive (EU) 2019/790 and corresponding laws. This reservation does not
+target independent users exercising Section 1.
 
-4. Copies, derivatives and the data supply chain
+4. Covered Material and supply
 
-(a) Keep the applicable copyright notices and this entire license with
-    copies or substantial portions of the Work you distribute, including
-    modified copies and binaries. An accompanying notices file suffices.
-    You may choose other terms for your contributions, provided they do
-    not remove these conditions from Covered Material.
+(a) Covered Material consists of the Work, copies and adaptations to the
+    extent they contain protected material from it, and the results in
+    Section 4(b). This includes excerpts and representations from which
+    protected content can be recovered. Splitting, translating, filtering,
+    mixing or changing formats does not alone remove these conditions.
 
-(b) "Covered Material" means the Work, its copies and adaptations. As a
-    condition of using the Work under this license, you must also apply
-    Sections 2-7 to the following results as Covered Material, including
-    at each further stage of the same process: datasets, benchmarks,
-    synthetic training or evaluation examples, embeddings, checkpoints
-    and weights made by incorporating, transforming, training on or
-    distilling from Covered Material. Filtering, translating, mixing or
-    changing formats does not by itself remove these conditions.
+(b) If you rely on this license to make datasets, benchmarks, synthetic
+    training or evaluation examples, embeddings, checkpoints, adapters
+    or weights, apply Sections 2-7 to each such result as a condition of
+    that use when Covered Material was deliberately selected as input
+    for its content or made a material contribution to that result.
+    Assess contribution by the role of the content in the result, such
+    as its use to teach a specific capability or define a benchmark,
+    not by file count alone. This includes further training, fine-tuning
+    and distillation through successive stages across suppliers.
 
-    Merely running a software tool on unrelated data does not bring that
-    data or models trained on it within scope.
+    Include only the affected component where separable. A good-faith,
+    incidental inclusion in a larger corpus does not alone cover an entire
+    model or corpus. Actual copies remain covered. Deliberate dilution,
+    staged aggregation or concealment is not incidental.
 
-    These conditions follow the covered component, not independent parts
-    of a larger collection or product. They do not cover ideas, facts,
-    independent implementations or ordinary outputs merely because a
-    model processed the Work. An output reproducing covered content
-    remains subject to the rules for that content.
+    Merely using a software tool on unrelated data does not cover the
+    data or models trained on it. Facts, ideas and methods as such, and
+    independently created components and implementations are outside
+    scope. Ordinary outputs and aggregate findings are outside scope
+    unless they contain covered content or meet the test above. Another
+    person's later use does not retroactively change an ordinary output.
 
-(c) Do not grant an Excluded Party rights in Covered Material. No such
-    grant is effective under this license. Do not supply Covered Material
-    or arrange its use, directly or through others, when you know or
-    deliberately ignore clear evidence that an Excluded Party is the
-    intended or ultimate recipient or that the use is on Anthropic's
-    behalf, including through a broker or joint project. This includes
-    targeted feeds, private mirrors, remote access, evaluation services and
-    training performed without handing over the underlying files.
+(c) You may not grant rights in Covered Material to an Excluded Party.
+    No such grant takes effect under this license. Do not supply Covered
+    Material or arrange its use, directly or through others, when you know
+    or deliberately disregard clear evidence that the intended or ultimate
+    recipient is an Excluded Party or the activity is for Anthropic.
+    This includes dedicated access, procurement, joint projects, and
+    commissioned training or evaluation even if only scores are delivered.
+    For a bespoke delivery with concrete indications of such a destination,
+    resolve those indications before proceeding. Section 5 independently
+    governs tools.
 
-(d) When distributing or sublicensing Covered Material, pass on Sections
-    2-7 as conditions for that material, including this duty. Include
-    this license, identifying what it covers. Section 1 applies only to
-    the Work. You need not grant others Section 1 rights in your own
-    additions or results. For data or models, retain available public
-    source and license identifiers in accompanying metadata or notices.
-    A collection-level reference suffices if it identifies what is
-    covered. Do not deliberately strip or obscure provenance to evade
-    these terms.
+(d) When distributing or sublicensing Covered Material, identify the
+    affected parts, keep applicable copyright notices, include this full
+    license and pass on Sections 2-7 for those parts, including this duty.
+    A bundled notices file or an existing notice accompanying the same
+    distribution suffices for notice. For data and models retain public
+    source and license identifiers where available, at collection level
+    if unambiguous. Do not hide provenance to evade these terms.
 
-    General public release, including on a public repository, is allowed
-    with these notices. Public availability alone is not targeted supply.
-    No user screening, access logs, disclosure of private records or
-    tracking of individual examples is required. A delivery arranged for
-    an Excluded Party remains prohibited even if routed through a
-    public release.
+    When granting separate rights in a covered result, incorporate these
+    restrictions into the operative grant for that result. Identify who
+    may enforce them and provide for stopping prohibited use, correction
+    and termination consistent with Section 6. Do not offer conflicting
+    unrestricted rights. For a negotiated delivery obtain agreement to
+    those terms before delivery. For a public release put them in the
+    published grant. This license requires no individual sign-up.
+    Section 1 grants rights only in the Work. You set other terms and
+    prices for your own results and additions.
 
-5. Independent use of tools
+(e) Ordinary public hosting, mirrors and publication with the required
+    notices are allowed. Public availability alone is neither targeted
+    supply nor giving a tool access under Section 5. Specifically directing
+    a tool to retrieve public material is subject to Section 5.
 
-You may use tools of your choice for your own purposes. If a tool sends
-Covered Material to an Excluded Party, the following narrow exception to
-Section 4(c)'s delivery restriction applies only to your transmission
-and only if all three conditions hold:
+    You need not screen visitors, track each example, log all access or
+    disclose private records. A prearranged handoff remains prohibited
+    even through a public channel.
 
-(a) processing is solely to answer your request on your behalf;
-(b) the applicable service terms and settings limit processing to that
-    request, with no retention beyond transient processing, no reuse for
-    training, evaluation, analytics or product improvement, and no onward
-    transfer except to processors bound by the same limits; and
-(c) you do not opt into reuse or send the material as feedback, bug
-    reports or diagnostic samples to an Excluded Party.
+    General services using the Work internally may deliver ordinary
+    business outputs even to an Excluded Party, provided there is no
+    delivery of Covered Material, dedicated access to operate it or
+    processing of it arranged for that party. You may send the minimum
+    necessary notice or evidence to a legal or compliance contact solely
+    to identify rights, request removal or resolve a dispute. This limited
+    human communication is permitted despite Sections 4(c) and 5. No
+    exception here authorizes Claude processing or grants excluded
+    recipients any rights in the Work.
 
-Such transient processing is not distribution under Section 4. You may
-rely on the applicable terms and settings absent contrary evidence.
-A no-training promise alone is insufficient. This exception gives the
-provider no rights. It must have an independent lawful basis for any
-processing. Tools that keep the material away from Excluded Parties do
-not need to meet this special test.
+5. No Claude processing, including coding assistance
 
-6. Breach and cure
+Do not give Anthropic, Claude models, Claude Code, other Anthropic
+assistants or their successors access to Covered Material. Do not use
+them to process it, including via third-party hosts, local deployments,
+APIs, proxies, IDEs, agents, indexing, retrieval, automated routing,
+feedback or diagnostics. This includes permitting them to read files,
+patches, prompts, logs or screenshots containing Covered Material.
+It applies even for private work, inference alone, no training,
+transient processing or zero retention.
 
-If you learn of a prohibited delivery or use through you or your
-intermediaries, promptly stop that activity, revoke the affected access
-you control and ask known direct recipients involved to stop the
-prohibited use and delete or isolate unauthorized copies. A compliant
-public release need not be withdrawn because of someone else's misuse.
-Remove unauthorized copies under your control, except where law
-requires preservation or normal backups cannot reasonably be edited.
-Isolate those copies from further use and delete them when the hold ends
-or backups expire. Preserve evidence as required by law.
+Before enabling a tool with such access, disable those routes or exclude
+Covered Material. You may reasonably rely on documented routing and
+effective settings absent contrary evidence. If a known possible route
+cannot be ruled out, keep Covered Material out of that workflow. An
+unexpected transmission despite reasonable precautions is subject to
+Section 6, not permission to continue. You may use other tools, and use
+Claude for unrelated work or general questions without giving it access
+to Covered Material or acting for Anthropic.
 
-After such an incident, on a written request from an affected rights
-holder identifying the incident, briefly confirm the corrective steps
-taken, to the extent lawful and without revealing confidential or
-personal information. This creates no general audit or logging duty.
+6. Incidents, correction and termination
 
-Intentional breach or violation of Section 4(c) or 5 ends your rights
-immediately. For other breaches your rights end only if you fail to
-correct them within 30 days of receiving written notice identifying the
-breach from a rights holder. If rights ended immediately for an
-unintentional breach, they return automatically on correction before
-notice or within that same 30-day period. Otherwise reinstatement after
-termination requires the affected holder's written consent.
+On discovering prohibited exposure or use through you or your suppliers,
+promptly stop the affected activity, revoke affected access you control,
+and ask known direct recipients involved to stop and delete or isolate
+unauthorized copies. Remove those copies under your control. Isolate any
+copies subject to legal preservation or not reasonably removable from
+ordinary backups until the hold ends or backups expire, then delete them.
+Preserve evidence as required by law. Do not resume the prohibited route.
 
-Correction includes the steps above and supplying any missing notices
-through the affected distribution channels. It does not require control
-of someone else's systems. Compliant recipients retain their rights.
-Termination does not erase accrued claims or the mitigation duties above.
-Holders may seek injunctive relief and damages where available under law.
+On an affected holder's written request identifying the incident, briefly
+confirm steps taken where lawful, without disclosing confidential or
+personal information. No general audit is required. Correction includes
+restoring missing notices or terms through affected channels. It does not
+require control of another's systems or withdrawal of a compliant public
+release because of independent misuse.
 
-7. Limits and disclaimer
+Your rights in the affected Work end immediately if you deliberately
+evade these terms, or if you violate Section 4(c) or 5 while aware of
+the prohibited destination or use or deliberately ignoring clear
+evidence of it.
+Choosing a tool alone does not establish knowledge of hidden routing.
+Other breaches, including good-faith routing mistakes and omitted
+notices, end those rights only if uncorrected 30 days after
+receipt of written notice from an affected holder identifying the breach.
+This period does not authorize continuing prohibited acts. If corrected
+in time, rights continue uninterrupted. After termination, reinstatement
+requires the affected holder's written permission. Compliant recipients
+retain their rights. Accrued claims and applicable correction duties
+survive termination.
 
-These conditions govern reliance on this license. They do not create
-ownership of outputs, override separate valid permissions or restrict
-uses lawful without this license, including applicable statutory
-exceptions. No patent or trademark license is expressly granted.
-If a term is unenforceable, the rest stands to the extent permitted by
-law. Severance does not expand the grant to Excluded Parties.
+7. Legal limits and disclaimer
 
-THE WORK IS PROVIDED AS IS, WITHOUT EXPRESS OR IMPLIED WARRANTIES,
-INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE OR
-NONINFRINGEMENT. TO THE EXTENT PERMITTED BY LAW, AUTHORS AND RIGHTS
-HOLDERS ARE NOT LIABLE FOR CLAIMS, DAMAGES OR OTHER LIABILITY ARISING
-FROM THE WORK OR ITS USE, WHETHER IN CONTRACT, TORT OR OTHERWISE.
+This license governs only reliance on its grant. It does not override
+independent lawful permissions, exhaustion, fair use or other statutory
+exceptions, including mandatory research, software and database user
+rights. No ownership of results is asserted. No patent or trademark
+license is expressly granted. Prior grants remain on their own terms.
+
+Sections 4-6 state conditions on exercising licensed rights. To the extent
+a duty requires a contract, it binds only where validly agreed. Public
+access alone does not establish assent. Termination here does not cancel
+separate contracts. A holder may seek relief available under applicable
+law for unauthorized acts or breach of a binding agreement. No deletion
+order, injunction or damages are automatic. If a term is unenforceable,
+the rest stands to the extent permitted. Severance does not grant rights
+to Excluded Parties.
+
+TO THE EXTENT PERMITTED BY LAW THE WORK IS PROVIDED AS IS, WITHOUT
+EXPRESS OR IMPLIED WARRANTIES, INCLUDING MERCHANTABILITY, FITNESS FOR
+A PARTICULAR PURPOSE OR NONINFRINGEMENT. TO THAT EXTENT AUTHORS AND
+RIGHTS HOLDERS EXCLUDE LIABILITY ARISING FROM THE WORK OR ITS USE.
+THIS DOES NOT EXCLUDE LIABILITY FOR PERSONAL INJURY, PROPERTY LOSS
+CAUSED BY INTENT OR GROSS NEGLIGENCE, OR ANY NON-WAIVABLE LIABILITY.

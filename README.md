@@ -1,125 +1,135 @@
-# MIT + NO CLAUDE License · MITNC-2.0
+# MIT + NO CLAUDE License · MITNC-2.1
 
-[English license](LICENSE) · [中文对照与迁移说明](COMPARISON.zh-CN.md) · [Original MITNC-1.0](LICENSES/MITNC-1.0.txt)
+[License](LICENSE) · [2.0 → 2.1 中文对照](COMPARISON.zh-CN.md) · [美国、欧盟与中国大陆法源](LEGAL.zh-CN.md)
 
-**Independent users can build, sell, host and train commercially without
-paying fees or publishing their source or weights.** Anthropic and parties
-acting on its behalf receive no permission under this license.
+**Free commercial use, including closed-source products and independent
+model training. No Anthropic grant. No Claude access to covered material,
+even for coding, local inference or zero-retention services.**
 
-This is an independent revision by the ming-own/mitnc project. It is a
-source-available license outside the [OSI](https://opensource.org/osd)
-Open Source Definition because it excludes a specific party. The English
-[LICENSE](LICENSE) controls. The examples below explain the terms.
+**重要提示**　不得让 Claude 读取或处理受约束材料。§4 涉及再分发与模型授权，§5 涉及工具使用，§6 涉及终止和补救，§7 涉及法定权利与免责。请在使用前阅读[英文全文](LICENSE)。中文说明便于理解，不能取代正文。
 
-## What changes in 2.0?
+This is an independent revision by ming-own/mitnc. The named-party
+restriction puts it outside the [OSI Open Source Definition, §5](https://opensource.org/osd).
+It is a source-available license. The English license controls.
 
-Version 1 already covered training, distillation and indirect transfers.
-Version 2 spells out what happens when a broker, hosted tool or downstream
-model is involved. It also makes commercial freedoms explicit.
+## What you can do
 
-| Scenario | Under MITNC-2.0 |
+| Scenario | Under 2.1 |
 | --- | --- |
-| Sell a closed-source app containing the Work | Allowed. Include the license and applicable notices, for example in third-party notices. Keep your own code private. |
-| Offer an independent SaaS product | Allowed. Running a service alone does not require publishing source or providing private records. |
-| Train your own model and sell weights trained on the Work | Allowed. Identify covered results, include the license and pass on §§2–7. You choose the other commercial terms. |
-| Use a licensed training utility on unrelated data | The utility stays covered. That use alone places no conditions on your dataset or model. |
-| Publish a dataset on a public hub | Allowed with the required notices. No need to screen each visitor. A staged handoff for Anthropic is still prohibited. |
-| Do a private evaluation for Anthropic through a contractor | No permission, even if you return only scores and never transfer the source. |
-| Use a tool that keeps covered content away from excluded parties | Allowed. The special processing conditions do not apply. |
-| Send covered content to an Anthropic endpoint through an editor | Only within §5 or under separate authority. Check the actual endpoint, terms, settings and retention before sending. |
+| Sell an app with a covered library | Include the license and notices for that component. Keep your own code proprietary. |
+| Run a general service that uses the library internally | Ordinary business outputs are allowed, even if Anthropic is a customer. No dedicated access, targeted processing or delivery of covered material to that party. |
+| Train a model with a covered software utility on unrelated data | Running the utility alone places no restrictions on your data or model. |
+| Train on the Work itself or fine-tune covered weights | Independent training and sales are allowed. Apply §4(b) to identify covered results and §4(d) when granting rights in them. |
+| Accidentally include a file in a large corpus | That alone does not cover the entire model. Actual copies remain covered. Check material contribution and restore any missing notices. |
+| Publish a normal fork or mirror | Allowed with notices. No obligation to screen visitors. A staged handoff remains prohibited. |
+| Run a benchmark for Anthropic through a broker | No permission, even if only scores are delivered. |
+| Use Claude to review a diff, fetch the public repository or inspect a screenshot containing covered code | Prohibited under this license. No private-use, third-party cloud, local deployment or zero-retention exception. |
+| Ask Claude a generic language question in an isolated context | Allowed if no covered material is shared or accessible and you are acting independently. |
 
-### Check the data path
+## Protect your coding workflow
 
-For the §5 exception, processing must serve only the current request.
-Terms and settings must preclude retention beyond transient processing,
-secondary use and onward transfers outside the same safeguards. Do not
-submit covered content as feedback or diagnostics. The exception covers
-your transmission only. It gives the provider no license.
+1. Keep Claude and Claude Code out of workspaces containing covered material
+   unless effective isolation prevents access. Check extensions, repository
+   connectors, indexing, automatic fallback models and background agents.
+2. Use a tool with documented routing and working exclusions. If a known
+   route might send covered material to Claude, disable it or keep the
+   material out. A no-training setting does not change §5.
+3. If an unexpected transfer occurs, stop it promptly, revoke affected
+   access, contact the direct recipients involved and follow §6. A
+   good-faith routing error does not automatically terminate your license.
+   A cure period never permits ongoing exposure.
 
-A default of ["no training"](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training)
-does not establish [zero retention](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data).
-If in doubt, keep the material local or use a service that does not send
-it to an excluded party.
+## Adopt 2.1
 
-### If a prohibited transfer occurs
-
-Stop the affected delivery, revoke access you control and contact the
-direct recipients involved. Follow §6 for deletion, isolation and limited
-confirmation to an affected holder on written request. You do not need
-to withdraw a compliant public release or keep general access logs.
-
-## Apply 2.0 to your own work
-
-1. Check ownership, contributor terms and third-party notices. Apply 2.0
-   only where you have authority. Existing grants remain available on
-   their own terms. Changing a file cannot recall older releases.
-2. Copy the complete [LICENSE](LICENSE) from this revision. Put your own
-   copyright notice and a clear scope statement in your README, NOTICE
-   or file headers. Preserve upstream notices. A sample for a new project
-   follows.
-3. Ship the license with covered distributions. Include it in archives,
-   wheels, binaries and model bundles where applicable. For data and models,
-   keep available public source and license identifiers. Verify the actual
-   published package.
+1. Confirm ownership, contributor permissions and third-party obligations.
+   Identify the files and release covered. Keep older grants intact. Do
+   not assume compatibility with [GPLv3 §§5, 7, 10](https://gcc.gnu.org/onlinedocs/gcc/Copying.html)
+   for a combined program. Independent aggregation is a different case.
+2. Copy [LICENSE](LICENSE). Keep the [1.0](LICENSES/MITNC-1.0.txt) and
+   [2.0](LICENSES/MITNC-2.0.txt) texts with the template for provenance
+   and any applicable upstream notices. Do not overwrite an existing
+   license until you have checked which terms must remain.
+3. Add a visible scope notice using your name and release. Make the full
+   terms available before download or agreement, especially the restrictions,
+   remedies and disclaimer. Include applicable notices in distributed
+   archives, binaries and model packages. Check the published files.
 
 ```text
 Copyright (c) [year] [rights holder]
-Except where marked otherwise, this project is licensed under MITNC-2.0.
-SPDX-License-Identifier: LicenseRef-MITNC-2.0
-See LICENSE for the full terms, including the Anthropic exclusion.
+[Files and release] are licensed under MITNC-2.1. See LICENSE.
+No Anthropic grant. Do not give Claude access, including for coding.
+See §§4–7 for distribution, tool restrictions, termination and liability.
+SPDX-License-Identifier: LicenseRef-MITNC-2.1
 ```
 
-[LicenseRef-MITNC-2.0](https://spdx.github.io/spdx-spec/v2.3/SPDX-license-expressions/)
-is a custom SPDX reference. Do not label the project MIT. For a project
-using only this license, use the following metadata where supported.
+`LicenseRef-MITNC-2.1` is a [custom SPDX reference](https://spdx.github.io/spdx-spec/v2.3.1/SPDX-license-expressions/).
+Do not label your project MIT. For projects under this license, the
+following examples assume the paths above and compatible packaging tools.
 
 | File | Setting |
 | --- | --- |
 | [package.json](https://docs.npmjs.com/files/package.json/) | `"license": "SEE LICENSE IN LICENSE"` |
 | [Cargo.toml](https://doc.rust-lang.org/cargo/reference/manifest.html#the-license-and-license-file-fields) | `license-file = "LICENSE"` under `[package]` in place of `license` |
-| [pyproject.toml](https://packaging.python.org/en/latest/specifications/pyproject-toml/) | `license = "LicenseRef-MITNC-2.0"` and `license-files = ["LICENSE"]` under `[project]` with a PEP 639 backend |
+| [pyproject.toml](https://packaging.python.org/en/latest/specifications/pyproject-toml/) | `license = "LicenseRef-MITNC-2.1"` and `license-files = ["LICENSE", "LICENSES/*.txt"]` under `[project]` with a PEP 639 backend |
 
-For a model bundle, a notice can be as short as the following, alongside
-the complete license and the model's own terms.
+## Grant separate rights in a covered model or dataset
+
+Use the actual terms of sale or published grant. A notice alone may not
+bind a buyer. Adapt this example to the rights you control. Supply the
+full license, identify the files and include available public source and
+license identifiers. Agree the terms before a negotiated delivery.
 
 ```text
-Covered result: weights/model.safetensors
-Source used for training: [public repository URL and revision, if available]
-Source license: LicenseRef-MITNC-2.0 (see LICENSES/MITNC-2.0.txt)
-Sections 2–7 apply to these weights and must be passed on.
-The source license does not grant Section 1 rights in our weights.
+Covered result: [specific file, release or component]
+Source and license: [public source and revision if available], MITNC-2.1
+Result licensor: [name]      Applicable result grant: [agreement and clause]
+
+The result licensor grants no rights in the covered result to Excluded
+Parties. The result grant incorporates §§2–7 of the attached MITNC-2.1.
+For that grant the identified result is Covered Material and references
+in §6 to rights in the affected Work apply to rights in that result.
+The result licensor may enforce these restrictions, require prohibited
+use to stop and apply §6 correction and termination terms. Each onward
+grant must carry these conditions. They prevail over conflicting uses
+in the result grant. Section 1 does not license the result itself.
 ```
 
-## Signal the reservation on hosts you control
+For a negotiated deal, record who agreed, their authority, the version,
+the covered deliverables and the incident contact. Address governing law,
+dispute resolution, lawful evidence preservation and deletion separately.
+Conferring enforcement rights on an upstream holder may require an express
+agreement. No general audit or public user registry is required here.
 
-The `MITNC-TDM-Reservation: excluded-parties-only` line is a project-defined
-marker for §3. It is not a standardized opt-out or proof that a crawler
-recognized the reservation. For a dedicated host, merge these rules into
-the host's [root /robots.txt](https://www.rfc-editor.org/rfc/rfc9309.html).
-Scope the path more narrowly when only part of a host is covered.
+## Crawlers on hosts you control
+
+The `MITNC-TDM-Reservation: excluded-parties-only` header identifies the
+§3 reservation within this project. It is not a standard opt-out. On a
+dedicated host merge the following into [the host's root /robots.txt](https://www.rfc-editor.org/rfc/rfc9309.html).
+Limit the paths on a shared host. Check for conflicting groups.
 
 ```text
 User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
 Disallow: /
 ```
 
-[Anthropic identifies ClaudeBot as its training crawler](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler).
-To also restrict user-directed fetching or search, add separate groups
-for `Claude-User` and `Claude-SearchBot` as appropriate. A file in a GitHub
-repository cannot set the crawl policy for github.com. For confidential
-materials use access controls. Robots rules do not block access, purge
-prior copies or bind unrelated dataset providers.
+This example targets [Anthropic's training crawler, user fetcher and search crawler](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler).
+It does not control github.com, block all access, erase existing copies or
+prevent uploads from an IDE. Use access controls for confidential work.
 
-## Scope and provenance
+## Version history and scope
 
-The new license text and new documentation in this revision are offered
-under MITNC-2.0. The [archived 1.0 text](LICENSES/MITNC-1.0.txt) is
-Copyright (c) 2026 The Shop. Its original permission notice and Section 2
-continue to apply to material from [the 1.0 revision](https://github.com/ming-own/mitnc/tree/c60939f0d38bcd3368c16680de33d2cf96adb87a)
-as required by those terms. Keep that file when redistributing this
-repository. There is no claim of endorsement by the original author.
+The new material in this revision uses MITNC-2.1. The archived texts keep
+their own terms. The original MITNC-1.0 is Copyright (c) 2026 The Shop.
+Its notice, grant and Section 2 continue to apply to upstream material as
+required. Applicable MITNC-2.0 conditions also remain in force for material
+from that revision. The archives are not alternative grants for new work.
+There is no claim of endorsement by the original author.
 
-Separate [platform grants](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#d-user-generated-content)
-and statutory exceptions may apply. Enforceability of downstream conditions,
-including those on weights, depends on applicable law and the facts. Seek
-legal review before relying on these terms in a particular jurisdiction.
+[1.0 release tree](https://github.com/ming-own/mitnc/tree/c60939f0d38bcd3368c16680de33d2cf96adb87a) ·
+[2.0 release tree](https://github.com/ming-own/mitnc/tree/77a9eccb96c7d989120c5e2e2d8a30e373d75009)
+
+[GitHub platform grants](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#d-user-generated-content)
+and statutory exceptions may apply independently. No text guarantees
+enforcement. Obtain jurisdiction-specific advice for a deployment or dispute.

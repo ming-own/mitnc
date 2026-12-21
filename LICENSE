@@ -1,28 +1,59 @@
-MIT + NO CLAUDE License (MITNC-2.1)
-SPDX-License-Identifier: LicenseRef-MITNC-2.1
+MIT + NO CLAUDE License (MITNC-2.0)
+MITNC-Revision: 2.2
+SPDX-License-Identifier: LicenseRef-MITNC-2.0-r2.2
 MITNC-TDM-Reservation: excluded-parties-only
+
+The release name is MITNC-2.0. This text is revision 2.2. The name alone
+does not select a revision or replace any earlier grant. Identify this
+revision when applying or passing on these terms.
 
 IMPORTANT. No grant to Anthropic. Do not give Claude access to Covered
 Material, even for private coding or zero-retention inference (Section 5).
-Distribution carries conditions (Section 4). See Sections 6 and 7 for
+Patents require a separate election (Section 1(c)). Distribution and
+negotiated deals carry conditions (Section 4). See Sections 6 and 7 for
 termination, correction, mandatory rights and limits on liability.
 
 1. Permission
 
-The "Work" is the material a rights holder designates under these terms,
-including software, research, text, documentation, prompts, configuration,
-data, benchmarks or weights. Each such holder grants everyone except
-Excluded Parties a worldwide, non-exclusive, royalty-free license under
-its copyright and applicable database rights for their full term,
-irrevocable except under Section 6, subject to Sections 2-7.
+(a) The "Work" is the material a rights holder designates under this
+    revision, including code, prose, documentation, research, prompts,
+    settings, data, benchmarks or weights. A "Contributor" is a holder
+    who releases material under this revision. Its "Contribution" is only
+    the material it has authority to release and so designates. "You"
+    means the person or entity exercising the rights, including an entity
+    acting through its authorized personnel. Attribution of conduct
+    follows applicable law. A patch alone does not relicense the rest of
+    a project.
 
-For any independent purpose, commercial or otherwise, you may use, run,
-copy, study, modify, translate, combine, compile, display, perform, publish,
-communicate to the public, make available online, distribute, sublicense,
-rent and sell the Work, including in proprietary products and services.
-You may extract and reuse data, train, fine-tune, evaluate and distill
-models, and sell the results. No publication of source code, data, weights
-or changes, payment, registration or prior approval is required.
+(b) Each Contributor grants every recipient except Excluded Parties
+    directly a worldwide, non-exclusive, royalty-free license under its
+    copyright and applicable database rights in its Contribution for
+    their full term, irrevocable except under Section 6, subject to
+    Sections 2-7. For any purpose independent of Anthropic, commercial or
+    otherwise, you may use, run, copy, study, modify, translate, combine,
+    compile, display, perform, publish, communicate to the public, make
+    available online, distribute, sublicense, rent and sell the Work,
+    including in proprietary products and services. You may extract and
+    reuse data, train, fine-tune, evaluate and distill models, and sell
+    results. No public release of source code, data, weights or patches,
+    registration, payment or prior approval is required by this license.
+    Section 4 describes notices for distributions.
+
+(c) Optional patents. Only a Contributor expressly adopting Section 1(c)
+    in a separate written notice identifying its Contribution grants
+    eligible recipients a worldwide, non-exclusive, royalty-free patent
+    license subject to Sections 2-7. For the life of the claims, you may
+    make, have made, use, offer for sale, sell, import and transfer that
+    Contribution. It covers only claims the Contributor can license that
+    are necessarily infringed by its Contribution alone or in the Work as
+    submitted. It excludes claims triggered solely by later changes or
+    combinations. If you initiate patent litigation alleging infringement
+    by that Contribution as supplied, your Section 1(c) grant for it ends
+    on filing, to the extent lawful. A purely defensive response is
+    excluded. This does not terminate copyright rights. Section 6 also
+    applies to this grant but cannot restore rights lost through patent
+    litigation. Copying this text or submitting a patch is not a patent
+    election.
 
 2. Excluded Parties
 
@@ -55,26 +86,36 @@ target independent users exercising Section 1.
 
 4. Covered Material and supply
 
-(a) Covered Material consists of the Work, copies and adaptations to the
-    extent they contain protected material from it, and the results in
-    Section 4(b). This includes excerpts and representations from which
-    protected content can be recovered. Splitting, translating, filtering,
-    mixing or changing formats does not alone remove these conditions.
+(a) Covered Material means the Work, protected portions reproduced in
+    copies or adaptations, and results under Section 4(b). Identify
+    coverage by release, file, directory or separable component. A
+    modified file remains covered as to material taken from the Work.
+    This includes binaries, excerpts and representations from which
+    protected content can be recovered. Splitting, moving, translating,
+    filtering, mixing or converting content does not remove coverage.
+
+    Merely linking, calling an interface, sharing a file or repository,
+    or shipping together does not extend these terms to independent
+    content. A patch containing only your own independent changes needs
+    no new license notice. Context copied into it is assessed separately.
 
 (b) If you rely on this license to make datasets, benchmarks, synthetic
-    training or evaluation examples, embeddings, checkpoints, adapters
-    or weights, apply Sections 2-7 to each such result as a condition of
-    that use when Covered Material was deliberately selected as input
-    for its content or made a material contribution to that result.
-    Assess contribution by the role of the content in the result, such
-    as its use to teach a specific capability or define a benchmark,
-    not by file count alone. This includes further training, fine-tuning
-    and distillation through successive stages across suppliers.
+    training or evaluation examples, embeddings, checkpoints, adapters or
+    weights, apply Sections 2-7 to each such result as a condition of
+    that use when Covered Material was deliberately selected as input for
+    its content or made a material contribution to that result. Assess
+    contribution by the role of the content in the result, such as its
+    use to teach a specific capability or define a benchmark, not by file
+    count alone. This includes further training, fine-tuning and
+    distillation through successive stages across suppliers.
 
-    Include only the affected component where separable. A good-faith,
-    incidental inclusion in a larger corpus does not alone cover an entire
-    model or corpus. Actual copies remain covered. Deliberate dilution,
-    staged aggregation or concealment is not incidental.
+    Cover only the affected component where separable. Good-faith
+    incidental inclusion during general collection does not by itself
+    cover an entire corpus or model. Actual copies remain covered.
+    Purpose-built extraction, repeated selection for a target capability
+    and agreed delivery specifications are evidence of selection.
+    Deliberate dilution, staged aggregation and concealment do not
+    qualify as incidental.
 
     Merely using a software tool on unrelated data does not cover the
     data or models trained on it. Facts, ideas and methods as such, and
@@ -83,112 +124,169 @@ target independent users exercising Section 1.
     unless they contain covered content or meet the test above. Another
     person's later use does not retroactively change an ordinary output.
 
-(c) You may not grant rights in Covered Material to an Excluded Party.
-    No such grant takes effect under this license. Do not supply Covered
-    Material or arrange its use, directly or through others, when you know
-    or deliberately disregard clear evidence that the intended or ultimate
-    recipient is an Excluded Party or the activity is for Anthropic.
-    This includes dedicated access, procurement, joint projects, and
-    commissioned training or evaluation even if only scores are delivered.
-    For a bespoke delivery with concrete indications of such a destination,
-    resolve those indications before proceeding. Section 5 independently
-    governs tools.
+(c) You may not grant rights in Covered Material to an Excluded Party. No
+    such grant takes effect under this license. Do not supply Covered
+    Material or arrange its use, directly or through others, when you
+    know or deliberately disregard clear evidence that the intended or
+    ultimate recipient is an Excluded Party or the activity is for
+    Anthropic. This includes dedicated access, procurement, joint
+    projects, and commissioned training or evaluation even if only scores
+    are delivered. For bespoke work or delivery, clarify concrete signs
+    of such a destination before proceeding. Relevant signs include
+    Anthropic named as end user, directing inputs, reserving access or
+    setting acceptance tests through a third party. If those signs remain
+    unresolved, withhold the affected delivery or service. Ordinary
+    funding, payment or a private tenant alone is insufficient. Section 5
+    separately governs tools.
 
 (d) When distributing or sublicensing Covered Material, identify the
-    affected parts, keep applicable copyright notices, include this full
-    license and pass on Sections 2-7 for those parts, including this duty.
-    A bundled notices file or an existing notice accompanying the same
-    distribution suffices for notice. For data and models retain public
-    source and license identifiers where available, at collection level
-    if unambiguous. Do not hide provenance to evade these terms.
+    parts and revision, keep applicable copyright, attribution, patent
+    and trademark notices, include this full license and pass on Sections
+    2-7 for those parts, including this duty. Indicate changes to
+    distributed covered files in the files or an accompanying change
+    notice. Routine compilation or packaging alone needs no change
+    notice. No public change history or source release is required. One
+    accompanying notices file or an existing notice for that distribution
+    suffices if complete. For data or models preserve available public
+    source and license identifiers, at collection level if clear. Do not
+    conceal provenance.
 
-    When granting separate rights in a covered result, incorporate these
-    restrictions into the operative grant for that result. Identify who
-    may enforce them and provide for stopping prohibited use, correction
-    and termination consistent with Section 6. Do not offer conflicting
-    unrestricted rights. For a negotiated delivery obtain agreement to
-    those terms before delivery. For a public release put them in the
-    published grant. This license requires no individual sign-up.
+    When separately licensing a covered result, put the restrictions in
+    its operative grant. Identify who can enforce them and provide for
+    stopping prohibited use, correction and termination consistent with
+    Section 6. Do not give conflicting unrestricted rights. A public
+    release may do this in published terms without individual sign-up.
     Section 1 grants rights only in the Work. You set other terms and
-    prices for your own results and additions.
+    prices for your own additions and results. See Section 4(f) for
+    negotiated deliveries.
 
 (e) Ordinary public hosting, mirrors and publication with the required
     notices are allowed. Public availability alone is neither targeted
-    supply nor giving a tool access under Section 5. Specifically directing
-    a tool to retrieve public material is subject to Section 5.
+    supply nor giving a tool access under Section 5. Specifically
+    directing a tool to retrieve public material is subject to Section 5.
 
     You need not screen visitors, track each example, log all access or
     disclose private records. A prearranged handoff remains prohibited
     even through a public channel.
 
     General services using the Work internally may deliver ordinary
-    business outputs even to an Excluded Party, provided there is no
-    delivery of Covered Material, dedicated access to operate it or
-    processing of it arranged for that party. You may send the minimum
-    necessary notice or evidence to a legal or compliance contact solely
-    to identify rights, request removal or resolve a dispute. This limited
-    human communication is permitted despite Sections 4(c) and 5. No
-    exception here authorizes Claude processing or grants excluded
-    recipients any rights in the Work.
+    business outputs even to an Excluded Party if there is no delivery of
+    Covered Material, dedicated access to operate it, or processing of it
+    arranged for that party. Dedicated access includes a shared endpoint
+    configured or reserved for that party to direct operation of Covered
+    Material itself. A paid account alone is not dedicated access.
+
+    You may send minimal evidence or notices to a human legal or
+    compliance contact solely for rights identification, removal or
+    disputes despite Sections 4(c) and 5. No exception here authorizes
+    Claude processing or grants excluded recipients rights in the Work.
+    Use a channel without a known Claude route.
+
+(f) Before a negotiated delivery of a covered result or starting bespoke
+    training or evaluation for another party using Covered Material,
+    obtain agreement to the applicable restrictions. Identify
+    deliverables, parties and incident contacts. Require recipients to
+    pass on applicable terms. Require each party, on confirming
+    prohibited exposure or use in that transaction, to promptly notify
+    the other affected parties, stop the breach within its control and
+    confirm corrective steps under Section 6. Require suppliers to relay
+    such reports promptly to affected upstream holders through available
+    contacts where lawful. Limit reports to necessary facts and steps,
+    protecting personal and confidential data.
+
+    Identify the affected upstream holders by name or unambiguous notice
+    and expressly entitle each to demand cessation and correction
+    directly from the party in breach for that holder's material and
+    affected results where law allows. If direct enforcement is
+    unavailable, require the other contracting party to pursue those
+    measures on the holder's request. These are requirements for the
+    agreement, not a promise that a nonparty automatically has standing.
+
+    Section 4(f) does not apply to ordinary public releases, generic
+    services under Section 4(e) or routine sales of software merely
+    containing a covered component. Bundling or relabeling a negotiated
+    delivery does not exempt it.
 
 5. No Claude processing, including coding assistance
 
-Do not give Anthropic, Claude models, Claude Code, other Anthropic
-assistants or their successors access to Covered Material. Do not use
-them to process it, including via third-party hosts, local deployments,
-APIs, proxies, IDEs, agents, indexing, retrieval, automated routing,
-feedback or diagnostics. This includes permitting them to read files,
-patches, prompts, logs or screenshots containing Covered Material.
-It applies even for private work, inference alone, no training,
-transient processing or zero retention.
+(a) Do not give Anthropic, Claude models, Claude Code, other Anthropic
+    assistants or their successors access to Covered Material or use them
+    to process it. Claude Code is covered even when configured to use
+    another model. This includes local deployments, third-party hosts,
+    proxies, APIs, IDEs, agents, indexing, retrieval, automated fallback,
+    feedback and diagnostics. It applies even for private work, inference
+    alone, no training, transient processing or zero retention.
 
-Before enabling a tool with such access, disable those routes or exclude
-Covered Material. You may reasonably rely on documented routing and
-effective settings absent contrary evidence. If a known possible route
-cannot be ruled out, keep Covered Material out of that workflow. An
-unexpected transmission despite reasonable precautions is subject to
-Section 6, not permission to continue. You may use other tools, and use
-Claude for unrelated work or general questions without giving it access
-to Covered Material or acting for Anthropic.
+(b) Granting effective read access is enough under this section, even
+    without a manual upload. This includes access through permissions,
+    connectors, repositories, diffs, prompts, logs or screenshots. Mere
+    installation without access is not a breach. Before enabling access,
+    disable prohibited routes or isolate Covered Material from them. You
+    may reasonably rely on provider documentation and effective settings
+    absent contrary evidence. If a known possible route cannot be ruled
+    out, keep Covered Material out of that workflow.
+
+(c) An unexpected exposure despite reasonable safeguards triggers the
+    response in Section 6, not permission to continue. You need not prove
+    the absence of undisclosed routes. Other tools and independent work
+    remain allowed. Isolated general questions, bare license identifiers
+    and non-reconstructive operational metrics alone do not give access.
+    This does not permit disclosing protected excerpts or giving Claude
+    access to read the underlying material.
 
 6. Incidents, correction and termination
 
-On discovering prohibited exposure or use through you or your suppliers,
-promptly stop the affected activity, revoke affected access you control,
-and ask known direct recipients involved to stop and delete or isolate
-unauthorized copies. Remove those copies under your control. Isolate any
-copies subject to legal preservation or not reasonably removable from
-ordinary backups until the hold ends or backups expire, then delete them.
-Preserve evidence as required by law. Do not resume the prohibited route.
+(a) On learning of prohibited exposure or use through you or your
+    intermediaries, promptly stop it, revoke affected access you control
+    and ask known direct recipients involved to stop and delete or
+    isolate unauthorized copies. Remove such copies you control. Preserve
+    evidence required by law. Isolate copies subject to a legal hold or
+    not reasonably removable from routine backups until the hold ends or
+    backups expire, then delete them. Do not resume a prohibited route.
 
-On an affected holder's written request identifying the incident, briefly
-confirm steps taken where lawful, without disclosing confidential or
-personal information. No general audit is required. Correction includes
-restoring missing notices or terms through affected channels. It does not
-require control of another's systems or withdrawal of a compliant public
-release because of independent misuse.
+    Restore missing notices or terms through affected channels. On a
+    written request identifying an incident from an affected holder,
+    briefly confirm steps taken where lawful, without exposing personal
+    or confidential information. Section 4(f) reporting is separate. No
+    general audit, control over others' systems or withdrawal of a
+    compliant public release due to independent misuse is required.
 
-Your rights in the affected Work end immediately if you deliberately
-evade these terms, or if you violate Section 4(c) or 5 while aware of
-the prohibited destination or use or deliberately ignoring clear
-evidence of it.
-Choosing a tool alone does not establish knowledge of hidden routing.
-Other breaches, including good-faith routing mistakes and omitted
-notices, end those rights only if uncorrected 30 days after
-receipt of written notice from an affected holder identifying the breach.
-This period does not authorize continuing prohibited acts. If corrected
-in time, rights continue uninterrupted. After termination, reinstatement
-requires the affected holder's written permission. Compliant recipients
-retain their rights. Accrued claims and applicable correction duties
-survive termination.
+(b) To the extent lawful, your rights in the affected Work end
+    immediately if you deliberately evade these terms or breach Section
+    4(c) or 5 while aware of the prohibited destination or use, or while
+    deliberately ignoring clear evidence of it. Choosing a tool alone
+    does not establish knowledge of hidden routing. Only the affected
+    holders can reinstate their respective grants in writing. Comply with
+    any mandatory notice or process requirements.
+
+(c) For other breaches, rights continue if corrected within 30 calendar
+    days after receipt of a written notice from the affected holder or
+    its authorized representative. The notice must identify the holder,
+    affected Work and revision, conduct, reasonable corrective steps and
+    reply channel. It must be delivered to the designated contact or
+    another address reasonably used by the recipient. The period starts
+    on receipt, not dispatch. It never permits continuing prohibited acts.
+
+    If uncured at the deadline, rights from that holder in that Work end
+    to the extent lawful. If this is the first termination under Section
+    6(c) by that holder for that Work and the breach was unintentional,
+    full correction restores those rights automatically from correction,
+    not retroactively. Otherwise written reinstatement is required.
+
+(d) Under both Sections 6(b) and 6(c), compliant downstream recipients
+    keep their own direct rights. Termination does not spread to
+    unrelated works or independent parties. Neither termination nor
+    correction erases accrued claims or remaining corrective duties.
 
 7. Legal limits and disclaimer
 
 This license governs only reliance on its grant. It does not override
 independent lawful permissions, exhaustion, fair use or other statutory
 exceptions, including mandatory research, software and database user
-rights. No ownership of results is asserted. No patent or trademark
-license is expressly granted. Prior grants remain on their own terms.
+rights. No ownership of results is asserted. No express patent license
+applies except as elected under Section 1(c). No trademark license or
+endorsement is given. Prior grants remain on their own terms. The English
+text controls translations to the extent permitted by law.
 
 Sections 4-6 state conditions on exercising licensed rights. To the extent
 a duty requires a contract, it binds only where validly agreed. Public
